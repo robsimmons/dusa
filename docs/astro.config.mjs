@@ -1,20 +1,15 @@
+// @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://dusa.rocks',
-  locale: 'https://google.com/',
   integrations: [
     starlight({
       title: 'Dusa',
       description: 'Documentation for the Dusa language',
-      social: {
-        github: 'https://github.com/robsimmons/dusa',
-      },
-      editLink: {
-        baseUrl: 'https://github.com/robsimmons/dusa/tree/main/docs/',
-      },
+      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/robsimmons/dusa' }],
       customCss: [
         './src/custom.css',
         '@fontsource/fira-mono/400.css',
@@ -29,11 +24,6 @@ export default defineConfig({
         '@fontsource/fira-sans/700.css',
         '@fontsource/fira-sans/800.css',
         '@fontsource/fira-sans-condensed/400.css',
-      ],
-      head: [
-        { tag: 'link', attrs: { rel: 'icon', href: '/dusa-icon-2.svg' } },
-        { tag: 'link', attrs: { rel: 'shortcut icon', href: '/dusa-icon-2.svg' } },
-        { tag: 'link', attrs: { rel: 'mask-icon', href: '/dusa-icon-2.svg', color: '#158f44' } },
       ],
       sidebar: [
         {
