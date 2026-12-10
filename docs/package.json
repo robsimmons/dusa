@@ -5,16 +5,18 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/check": "^0.9.12",
     "@astrojs/starlight": "^0.43.2",
     "@fontsource/fira-mono": "^5.3.0",
     "@fontsource/fira-sans": "^5.3.0",
     "@fontsource/fira-sans-condensed": "^5.3.0",
     "astro": "^7.3.6",
-    "sharp": "^0.35.3"
+    "sharp": "^0.35.3",
+    "typescript": "^6.0.3"
   }
 }
