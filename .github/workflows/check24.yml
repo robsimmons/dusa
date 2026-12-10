@@ -1,4 +1,4 @@
-name: Dusa tests (node v18)
+name: Dusa tests (node v24)
 
 on:
   push:
