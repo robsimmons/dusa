@@ -21,13 +21,10 @@ jobs:
       - run: npm ci
 
       - name: Build package
-        run: npm run lib
-
-      - name: Build website
-        run: npm run build
+        run: npm run build -w=core
 
       - name: Build docs
-        run: |
-          cd docs
-          npm ci
-          npm run build
+        run: npm run build -w=docs
+
+      - name: Build website
+        run: npm run build -w=frontend
