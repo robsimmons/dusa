@@ -10,6 +10,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment: npmjs
     steps:
       - name: Checkout
         uses: actions/checkout@v7
