@@ -2,7 +2,14 @@
   "private": true,
   "type": "module",
   "workspaces": [
-    "frontend",
-    "core"
-  ]
+    "core",
+    "docs",
+    "frontend"
+  ],
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+        "typescript-eslint": "^8.16.0"
+  }
 }

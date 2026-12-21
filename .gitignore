@@ -13,7 +13,7 @@ dist-ssr
 *.local
 coverage
 lib/
-dusa.umd.js
+core/dusa.umd.js
 
 # Editor directories and files
 .vscode/*
