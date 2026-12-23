@@ -1,4 +1,4 @@
-import { Dusa, DusaIterator, BigFact as OutputFact, BytecodeProgram } from '../client.js';
+import { Dusa, DusaIterator, BigFact as OutputFact, BytecodeProgram } from 'dusa';
 
 export type WorkerQuery = {
   type: 'list';
@@ -19,9 +19,7 @@ export type WorkerToAppMsg =
   | { type: 'done' };
 
 export type AppToWorkerMsg =
-  | { type: 'load'; program: BytecodeProgram }
-  | { type: 'stop' }
-  | { type: 'start' };
+  { type: 'load'; program: BytecodeProgram } | { type: 'stop' } | { type: 'start' };
 
 const CYCLE_LIMIT = 5000;
 const STATS_UPDATE = 100;

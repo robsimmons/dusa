@@ -17,6 +17,6 @@
     "forceConsistentCasingInFileNames": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src/**/*.ts"],
-  "exclude": ["src/**/*.test.ts", "src/web/*"]
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts", "src/cli.ts"]
 }

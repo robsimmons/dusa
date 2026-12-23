@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "noEmit": true,
+
+    /* These options support consistent usage of the same imports across
+     * projects that use a Vite-style bundler or Node-style type stripping. */
+    "allowImportingTsExtensions": true,
+    // "erasableSyntaxOnly": true,
+    // "verbatimModuleSyntax": true,
+
+    /* Linting */
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true
+    // "noUncheckedIndexedAccess": true
+  }
+}

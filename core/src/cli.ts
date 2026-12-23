@@ -9,7 +9,7 @@ import {
 } from './client.js';
 
 import { parseArgs, ParseArgsConfig } from 'util';
-import { readFileSync } from 'fs';
+import { readFileSync } from 'node:fs';
 
 function parseArgsConfig(args: string[]): ParseArgsConfig {
   return {

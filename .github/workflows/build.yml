@@ -12,23 +12,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Use Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 22.x
-          registry-url: 'https://registry.npmjs.org'
+          node-version: 26.x
       - run: npm ci
 
       - name: Build package
-        run: npm run lib
-
-      - name: Build website
-        run: npm run build
+        run: npm run build -w=core
 
       - name: Build docs
-        run: |
-          cd docs
-          npm ci
-          npm run build
+        run: npm run build -w=docs
+
+      - name: Build website
+        run: npm run build -w=frontend

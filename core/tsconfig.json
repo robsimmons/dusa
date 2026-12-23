@@ -1,20 +1,27 @@
 {
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  }
+}
+
+/* {
   "compilerOptions": {
     "target": "ES2022",
     "useDefineForClassFields": true,
-    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "lib": ["ES2022"],
+    "types": ["node"],
     "module": "NodeNext",
     "skipLibCheck": true,
-    "types": ["vitest/globals"],
 
-    /* Bundler mode */
+     Bundler mode 
     "moduleResolution": "NodeNext",
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-jsx",
     "resolveJsonModule": true,
 
-    /* Linting */
+     Linting 
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
@@ -24,5 +31,6 @@
   },
 
   "include": ["src"],
-  "references": [{ "path": "./tsconfig.node.json" }]
+  "exclude": ["src/cli.ts", "src/cli.test.ts"]
 }
+*/

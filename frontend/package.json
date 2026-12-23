@@ -1,0 +1,33 @@
+{
+  "name": "@calculemus/dusafrontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prettier": "prettier --ignore-path ../.gitignore --check .",
+    "prettier:fix": "prettier --ignore-path ../.gitignore --write .",
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "author": "Rob Simmons",
+  "devDependencies": {
+    "@codemirror/commands": "^6.3.0",
+    "@codemirror/language": "^6.9.2",
+    "@codemirror/lint": "^6.8.3",
+    "@codemirror/state": "^6.3.1",
+    "@codemirror/view": "^6.21.4",
+    "@lezer/highlight": "^1.1.6",
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^6.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sketchzone": "^0.0.12",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "dusa": "^0.1.7"
+  }
+}

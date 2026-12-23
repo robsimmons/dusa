@@ -1,0 +1,52 @@
+{
+  "name": "dusa",
+  "version": "0.1.8",
+  "type": "module",
+  "main": "lib/client.js",
+  "unpkg": "./dusa.umd.js",
+  "jsdelivr": "./dusa.umd.js",
+  "types": "lib/client.d.ts",
+  "exports": {
+    ".": {
+      "require": "./lib/client.cjs",
+      "import": "./lib/client.js"
+    },
+    "./internals": "./lib/internals.js"
+  },
+  "homepage": "https://dusa.rocks",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/robsimmons/dusa"
+  },
+  "bugs": {
+    "url": "https://github.com/robsimmons/dusa/issues"
+  },
+  "keywords": [
+    "data",
+    "database",
+    "datalog",
+    "logic programming"
+  ],
+  "bin": "dusa",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "check": "tsc && tsc --project tsconfig.package.json",
+    "coverage": "vitest run --coverage",
+    "dev": "vite",
+    "build": "npm run check && rollup lib/client.js --file lib/client.cjs --format cjs && rollup lib/global.js --file dusa.umd.js --format umd --name Dusa",
+    "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
+    "prettier": "prettier --ignore-path ../.gitignore --check .",
+    "prettier:fix": "prettier --ignore-path ../.gitignore --write .",
+    "preview": "vite preview",
+    "protobuf": "buf generate --template proto/buf.gen.yaml proto && prettier --write src/gen/*.ts",
+    "test": "vitest run",
+    "watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.0",
+    "@vitest/coverage-v8": "^5.0.1",
+    "eslint": "^9.15.0",
+    "rollup": "^5.0.0",
+    "vitest": "^5.0.1"
+  }
+}
