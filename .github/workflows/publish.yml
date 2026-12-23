@@ -23,7 +23,7 @@ jobs:
       - run: npm ci
 
       - name: Build package
-        run: npm run lib -w=core
+        run: npm run build -w=core
 
       - name: Publish package
         run: npm stage publish -w=core
