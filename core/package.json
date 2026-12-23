@@ -1,6 +1,6 @@
 {
   "name": "dusa",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "type": "module",
   "main": "lib/client.js",
   "unpkg": "./dusa.umd.js",
