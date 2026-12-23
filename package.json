@@ -7,7 +7,9 @@
     "frontend"
   ],
   "scripts": {
-    "build": "npm run build -w=core && npm run build -w=docs && npm run build -w=frontend && mv docs/dist/* frontend/dist"
+    "build": "npm run build -w=core && npm run build -w=docs && npm run build -w=frontend && mv docs/dist/* frontend/dist",
+    "prettier": "prettier --check .",
+    "prettier:fix": "prettier --write ."
   },
   "devDependencies": {
     "eslint": "^9.15.0",

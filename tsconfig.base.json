@@ -12,7 +12,7 @@
     /* Linting */
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
-    "noImplicitReturns": true,
+    "noImplicitReturns": true
     // "noUncheckedIndexedAccess": true
   }
 }

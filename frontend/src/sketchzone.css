@@ -154,9 +154,9 @@ main {
   width: 100%;
   min-height: 100%;
   display: grid;
-  grid-template-columns: calc(
-      var(--sketchzone-button-height) + 3 * var(--sketchzone-small-padding)
-    ) 1fr;
+  grid-template-columns:
+    calc(var(--sketchzone-button-height) + 3 * var(--sketchzone-small-padding))
+    1fr;
 }
 
 /* Buttons
@@ -328,9 +328,9 @@ button:hover {
 /* Currently Displayed Sketch */
 #sketchzone-active-sketch {
   display: grid; /* display: none;  JS sets as 'grid' to avoid resize flash */
-  grid-template-columns: var(--sketchzone-text-editor-panel-width) var(
-      --sketchzone-fixed-padding
-    ) minmax(250px, 1fr);
+  grid-template-columns:
+    var(--sketchzone-text-editor-panel-width) var(--sketchzone-fixed-padding)
+    minmax(250px, 1fr);
   grid-template-areas: 'editor divider viewer';
   --sketchzone-text-editor-height: var(--sketchzone-sketch-height);
 }
