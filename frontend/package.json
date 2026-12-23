@@ -1,4 +1,5 @@
 {
+  "name": "@calculemus/dusafrontend",
   "private": true,
   "type": "module",
   "scripts": {
