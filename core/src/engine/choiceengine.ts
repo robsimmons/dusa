@@ -1,14 +1,14 @@
-import { cons, List, uncons } from '../datastructures/conslist.js';
-import { Data, DataMap, DataSet } from '../datastructures/data.js';
+import { cons, type List, uncons } from '../datastructures/conslist.js';
+import { type Data, DataMap, DataSet } from '../datastructures/data.js';
 import { Database } from '../datastructures/database.js';
 import {
-  Conflict,
+  type Conflict,
   createSearchState,
   empty,
   learnImmediateConsequences,
-  SearchState,
+  type SearchState,
 } from './forwardengine.js';
-import { Program } from './program.js';
+import type { Program } from './program.js';
 
 /**
  * Executing a finite choice logic program is the process of gradually
@@ -100,12 +100,11 @@ function forceChoice(parent: ChoiceTreeNode, choice: ChoiceIndex): ForcedChoiceT
   child.ref = { type: 'leaf', state };
   return child as ForcedChoiceTree;
 }
-
-export enum StepResult {
-  IS_MODEL = 0,
-  DEFERRED = 2,
-  STEPPED = 3,
-}
+export const StepResult = {
+  IS_MODEL: 0,
+  DEFERRED: 2,
+  STEPPED: 3,
+} as const;
 
 /**
  * A zipper always points to a particular subtree. This function deletes that
@@ -166,7 +165,7 @@ export interface Stats {
   models: number;
 }
 
-export function stepState(prog: Program, state: SearchState): StepResult | Conflict {
+export function stepState(prog: Program, state: SearchState):  | Conflict {
   if (state.agenda === null) {
     if (state.deferred.size > 0) {
       return StepResult.DEFERRED;

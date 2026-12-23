@@ -1,5 +1,5 @@
-import { ConclusionN, InstructionN, PatternN, ProgramN, RuleN } from './bytecode.js';
-import { Term } from './termoutput.js';
+import type { ConclusionN, InstructionN, PatternN, ProgramN, RuleN } from './bytecode.js';
+import type { Term } from './termoutput.js';
 
 const MAX_INT = BigInt(Number.MAX_SAFE_INTEGER);
 const MIN_INT = BigInt(Number.MIN_SAFE_INTEGER);

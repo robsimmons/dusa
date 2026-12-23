@@ -1,6 +1,6 @@
-import { Issue, ParserResponse, StreamParser } from '../parsing/parser.js';
-import { SourceLocation, SourcePosition } from '../parsing/source-location.js';
-import { StringStream } from '../parsing/string-stream.js';
+import type { Issue, ParserResponse, StreamParser } from '../parsing/parser.js';
+import type { SourceLocation, SourcePosition } from '../parsing/source-location.js';
+import type { StringStream } from '../parsing/string-stream.js';
 
 type StateRoot =
   | {

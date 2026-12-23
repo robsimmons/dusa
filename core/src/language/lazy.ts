@@ -1,4 +1,4 @@
-import { FlatDeclaration, FlatPremise } from './flatten.js';
+import type { FlatDeclaration, FlatPremise } from './flatten.js';
 
 function toLazyPred(str: string) {
   return `$lazy$demand$${str}`;

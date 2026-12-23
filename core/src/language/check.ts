@@ -1,15 +1,15 @@
-import { Issue } from '../parsing/parser.js';
-import { SourceLocation } from '../parsing/source-location.js';
-import { BUILT_IN_PRED, builtinModes } from './dusa-builtins.js';
+import type { Issue } from '../parsing/parser.js';
+import type { SourceLocation } from '../parsing/source-location.js';
+import type { BUILT_IN_PRED, builtinModes } from './dusa-builtins.js';
 import {
-  ParsedBuiltin,
-  ParsedDeclaration,
-  ParsedLazy,
-  ParsedTopLevel,
+  type ParsedBuiltin,
+  type ParsedDeclaration,
+  type ParsedLazy,
+  type ParsedTopLevel,
   visitPropsInProgram,
   visitTermsInDecl,
 } from './syntax.js';
-import { ParsedPattern, termToString, theseVarsGroundThisPattern } from './terms.js';
+import { type ParsedPattern, termToString, theseVarsGroundThisPattern } from './terms.js';
 
 function mkErr(msg: string, loc: SourceLocation): Issue {
   return { type: 'Issue', severity: 'error', msg, loc };

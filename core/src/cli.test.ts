@@ -1,6 +1,6 @@
 import { test, expect } from 'vitest';
 import { runDusaCli } from './cli.js';
-import { InputFact } from './termoutput.js';
+import type { InputFact } from './termoutput.js';
 
 function testCli(args: (string | InputFact)[]) {
   const outs: string[] = [];

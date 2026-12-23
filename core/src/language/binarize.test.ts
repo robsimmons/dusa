@@ -2,16 +2,16 @@ import { test, expect } from 'vitest';
 import {
   binarize,
   binarizedProgramToString,
-  BinarizedProgram,
+  type BinarizedProgram,
   makeIntermediatePredicatesMatchJoinOrder,
   hasWellOrderedIntermediatePredicateArguments,
 } from './binarize.js';
 import { flattenDecls } from './flatten.js';
 import { parse } from './dusa-parser.js';
-import { BUILT_IN_PRED } from './dusa-builtins.js';
+import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import { check } from './check.js';
-import { ParsedDeclaration } from './syntax.js';
-import { Pattern } from './terms.js';
+import type { ParsedDeclaration } from './syntax.js';
+import type { Pattern } from './terms.js';
 import { transformLazy } from './lazy.js';
 
 export function srcToBinarized(source: string) {

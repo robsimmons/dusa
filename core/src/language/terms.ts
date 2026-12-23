@@ -1,4 +1,4 @@
-import { SourceLocation } from '../parsing/source-location.js';
+import type { SourceLocation } from '../parsing/source-location.js';
 
 export type Pattern =
   | { type: 'trivial' }
