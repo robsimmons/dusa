@@ -14,13 +14,17 @@ import {
 } from '@codemirror/view';
 import { classHighlighter } from '@lezer/highlight';
 
-import { ParserState, dusaTokenizer } from '../language/dusa-tokenizer.js';
-import { StringStream } from '../parsing/string-stream.js';
-import { Issue, parseWithStreamParser } from '../parsing/parser.js';
-import { parseTokens } from '../language/dusa-parser.js';
-import { ParsedDeclaration } from '../language/syntax.js';
-import { check } from '../language/check.js';
-import { SourcePosition } from '../parsing/source-location.js';
+import {
+  ParserState,
+  dusaTokenizer,
+  StringStream,
+  Issue,
+  parseTokens,
+  ParsedDeclaration,
+  check,
+  SourcePosition,
+  parseWithStreamParser,
+} from 'dusa/internals';
 
 const bogusPosition = {
   start: { line: 1, column: 1, index: 0 },

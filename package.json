@@ -6,10 +6,13 @@
     "docs",
     "frontend"
   ],
+  "scripts": {
+    "build": "npm run build -w=core && npm run build -w=docs && npm run build -w=frontend && mv docs/dist/* frontend/dist"
+  },
   "devDependencies": {
     "eslint": "^9.15.0",
     "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-        "typescript-eslint": "^8.16.0"
+    "typescript-eslint": "^8.16.0"
   }
 }

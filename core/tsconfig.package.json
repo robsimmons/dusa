@@ -1,15 +1,29 @@
 {
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "noEmit": false,
+    "outDir": "lib",
+    "rootDir": "src",
+    "declaration": true,
+    "rewriteRelativeImportExtensions": true
+  }
+}
+
+/* {
   "compilerOptions": {
     "target": "ES2022",
     "module": "ES2022",
     "skipLibCheck": true,
 
-    /* Bundling */
+     Bundling 
     "outDir": "lib",
+    "rootDir": "src",
+    "types": ["node"],
     "declaration": true,
     "esModuleInterop": true,
 
-    /* Linting */
+     Linting 
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
@@ -18,5 +32,6 @@
     "noFallthroughCasesInSwitch": true
   },
   "include": ["src"],
-  "exclude": ["src/**/*.test.ts"]
+  "exclude": [
 }
+*/

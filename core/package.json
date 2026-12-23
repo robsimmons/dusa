@@ -7,8 +7,11 @@
   "jsdelivr": "./dusa.umd.js",
   "types": "lib/client.d.ts",
   "exports": {
-    "require": "./lib/client.cjs",
-    "import": "./lib/client.js"
+    ".": {
+      "require": "./lib/client.cjs",
+      "import": "./lib/client.js"
+    },
+    "./internals": "./lib/internals.js"
   },
   "homepage": "https://dusa.rocks",
   "repository": {
@@ -30,7 +33,7 @@
     "check": "tsc && tsc --project tsconfig.package.json",
     "coverage": "vitest run --coverage",
     "dev": "vite",
-    "build": "npm run tsc && rollup lib/client.js --file lib/client.cjs --format cjs && rollup lib/global.js --file dusa.umd.js --format umd --name Dusa",
+    "build": "npm run check && rollup lib/client.js --file lib/client.cjs --format cjs && rollup lib/global.js --file dusa.umd.js --format umd --name Dusa",
     "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
     "prettier": "prettier --ignore-path ../.gitignore --check .",
     "prettier:fix": "prettier --ignore-path ../.gitignore --write .",

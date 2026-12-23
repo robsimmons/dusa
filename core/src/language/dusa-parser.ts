@@ -11,12 +11,10 @@ interface ImperativeStream<T> {
 }
 
 export class DusaSyntaxError extends SyntaxError {
-  public name = 'DusaSyntaxError';
-  public message: string;
+  public override name = 'DusaSyntaxError';
   public loc?: SourceLocation;
   constructor(msg: string, loc?: SourceLocation) {
-    super();
-    this.message = msg;
+    super(msg);
     this.loc = loc;
   }
 }

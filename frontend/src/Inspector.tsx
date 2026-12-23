@@ -8,7 +8,7 @@ import {
   type Issue,
   type BigFact,
   type BigTerm,
-} from '../client.js';
+} from 'dusa';
 import {
   ChevronLeftIcon,
   ChevronRightIcon,
@@ -17,7 +17,7 @@ import {
   PauseIcon,
   PlayIcon,
 } from '@radix-ui/react-icons';
-import { escapeString } from '../datastructures/data.js';
+// import { escapeString } from 'dusa';
 
 interface Props {
   doc: DOCUMENT;
@@ -28,7 +28,7 @@ const ICON_SIZE = '24px';
 
 function Term({ term }: { term: BigTerm }) {
   if (term === null) return '()';
-  if (typeof term === 'string') return `"${escapeString(term)}"`;
+  if (typeof term === 'string') return `"${/*escapeString*/ term}"`;
   if (typeof term === 'bigint') return `${term}`;
   if (typeof term === 'boolean') return `#${term}`;
   if (term.name === null) return `#${term.value}`;
@@ -212,9 +212,9 @@ export default function Inspector({ doc, visible }: Props) {
       <div id="inspector-body">
         {solutions.length > 0 &&
           (solutionIndex === null ? (
-            <Solution facts={solutions[solutions.length - 1]} />
+            <Solution facts={solutions[solutions.length - 1]!} />
           ) : (
-            <Solution facts={solutions[solutionIndex]} />
+            <Solution facts={solutions[solutionIndex]!} />
           ))}
       </div>
       <div id="inspector-foot">
