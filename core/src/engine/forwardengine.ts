@@ -1,9 +1,9 @@
 import { AttributeMap } from '../datastructures/attributemap.js';
-import { cons, List } from '../datastructures/conslist.js';
-import { Data, DataSet, HashCons } from '../datastructures/data.js';
-import { Constraint, Database } from '../datastructures/database.js';
+import { cons, type List } from '../datastructures/conslist.js';
+import { type Data, DataSet, HashCons } from '../datastructures/data.js';
+import { type Constraint, Database } from '../datastructures/database.js';
 import { apply, match } from './dataterm.js';
-import { Program, Conclusion } from './program.js';
+import type { Program, Conclusion } from './program.js';
 import { runInstructions } from './stackmachine.js';
 
 type Intermediate = { type: 'intermediate'; name: string; args: Data[] };

@@ -1,6 +1,6 @@
-import { Pattern } from '../bytecode.js';
-import { Data, HashCons } from '../datastructures/data.js';
-import { CPattern } from './program.js';
+import type { Pattern } from '../bytecode.js';
+import { type Data, HashCons } from '../datastructures/data.js';
+import type { CPattern } from './program.js';
 
 export function match(data: HashCons, mutableSubst: Data[], pattern: Pattern, term: Data): boolean {
   if (pattern.type === 'var') {

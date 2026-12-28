@@ -1,18 +1,18 @@
-import { Data } from './data.js';
+import type { Data } from './data.js';
 import {
-  AVL as Tree,
+  type AVL as Tree,
   lookup as lookupTree,
   insert as insertTree,
   remove as removeTree,
   choose as chooseTree,
-  Ref,
+  type Ref,
 } from './avl.js';
 import {
-  Trie,
+  type Trie,
   lookup as lookupTrie,
   insert as insertTrie,
   remove as removeTrie,
-  TrieNode,
+  type TrieNode,
 } from './trie.js';
 
 export class AttributeMap<T> {

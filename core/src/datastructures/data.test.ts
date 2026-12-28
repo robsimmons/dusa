@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest';
-import { DataView, HashCons } from './data.js';
+import { type DataView, HashCons } from './data.js';
 
 test('Internalizing basic types', () => {
   const data = new HashCons();

@@ -105,6 +105,7 @@ export const StepResult = {
   DEFERRED: 2,
   STEPPED: 3,
 } as const;
+export type StepResultValue = (typeof StepResult)[keyof typeof StepResult];
 
 /**
  * A zipper always points to a particular subtree. This function deletes that
@@ -165,7 +166,7 @@ export interface Stats {
   models: number;
 }
 
-export function stepState(prog: Program, state: SearchState):  | Conflict {
+export function stepState(prog: Program, state: SearchState): StepResultValue | Conflict {
   if (state.agenda === null) {
     if (state.deferred.size > 0) {
       return StepResult.DEFERRED;

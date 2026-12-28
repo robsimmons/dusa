@@ -1,6 +1,6 @@
-import { Program } from './program.js';
-import { Data, DataView, HashCons } from '../datastructures/data.js';
-import { Instruction } from '../bytecode.js';
+import type { Program } from './program.js';
+import { type Data, type DataView, HashCons } from '../datastructures/data.js';
+import type { Instruction } from '../bytecode.js';
 
 /** Stack machine running a sequence of Instruction statements */
 export function* runInstructions(

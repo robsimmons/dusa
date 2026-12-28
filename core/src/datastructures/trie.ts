@@ -1,11 +1,11 @@
 import {
-  AVLNode as TreeNode,
+  type AVLNode as TreeNode,
   insert as insertTree,
   lookup as lookupTree,
   remove as removeTree,
   visit as visitTree,
   singleton as singletonTree,
-  Ref,
+  type Ref,
 } from './avl.js';
 
 export type TrieNode<K, V> =

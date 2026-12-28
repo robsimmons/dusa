@@ -1,7 +1,7 @@
 import { test, expect } from 'vitest';
 import { Database } from '../datastructures/database.js';
 import { execute } from './choiceengine.js';
-import { ingestBytecodeProgram, Program } from './program.js';
+import { ingestBytecodeProgram, type Program } from './program.js';
 import { compileBig } from '../compile.js';
 
 function build(source: string) {
