@@ -9,29 +9,3 @@
     "rewriteRelativeImportExtensions": true
   }
 }
-
-/* {
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "ES2022",
-    "skipLibCheck": true,
-
-     Bundling 
-    "outDir": "lib",
-    "rootDir": "src",
-    "types": ["node"],
-    "declaration": true,
-    "esModuleInterop": true,
-
-     Linting 
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noImplicitReturns": true,
-    "forceConsistentCasingInFileNames": true,
-    "noFallthroughCasesInSwitch": true
-  },
-  "include": ["src"],
-  "exclude": [
-}
-*/

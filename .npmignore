@@ -1,4 +1,5 @@
 *.test.js
+*.test.d.ts
 isolate*
 
 /.builds
