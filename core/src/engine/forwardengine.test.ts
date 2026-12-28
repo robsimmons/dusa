@@ -1,5 +1,9 @@
 import { test, expect } from 'vitest';
-import { createSearchState, learnImmediateConsequences, type SearchState } from './forwardengine.js';
+import {
+  createSearchState,
+  learnImmediateConsequences,
+  type SearchState,
+} from './forwardengine.js';
 import { HashCons } from '../datastructures/data.js';
 import { ingestBytecodeProgram, type Program } from './program.js';
 import { compile } from '../client.js';
