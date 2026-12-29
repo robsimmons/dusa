@@ -1,7 +1,7 @@
 import { test, expect } from 'vitest';
 import { srcToBinarized } from './binarize.test.js';
 import {
-  BinarizedProgram,
+  type BinarizedProgram,
   binarizedProgramToString,
   makeIntermediatePredicatesMatchJoinOrder,
 } from './binarize.js';

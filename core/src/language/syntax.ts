@@ -1,7 +1,7 @@
-import { Issue } from '../parsing/parser.js';
-import { SourceLocation } from '../parsing/source-location.js';
-import { BUILT_IN_PRED } from './dusa-builtins.js';
-import { ParsedPattern, Pattern, freeVars, termToString } from './terms.js';
+import type { Issue } from '../parsing/parser.js';
+import type { SourceLocation } from '../parsing/source-location.js';
+import type { BUILT_IN_PRED } from './dusa-builtins.js';
+import { type ParsedPattern, type Pattern, freeVars, termToString } from './terms.js';
 
 export interface ParsedProposition {
   type: 'Proposition';

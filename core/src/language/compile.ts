@@ -1,15 +1,15 @@
-import { Program } from '../bytecode.js';
+import type { Program } from '../bytecode.js';
 import {
   binarize,
   binarizedProgramToString,
   makeIntermediatePredicatesMatchJoinOrder,
 } from './binarize.js';
 import { generateBytecode } from './bytecode.js';
-import { BUILT_IN_PRED } from './dusa-builtins.js';
+import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import { flattenDecls, flatProgramToString } from './flatten.js';
 import { generateIndices } from './indexes.js';
 import { transformLazy } from './lazy.js';
-import { ParsedDeclaration, ParsedTopLevel } from './syntax.js';
+import type { ParsedDeclaration, ParsedTopLevel } from './syntax.js';
 
 export function indexToRuleName(index: number): string {
   if (index >= 26) {

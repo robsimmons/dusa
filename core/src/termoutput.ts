@@ -1,4 +1,4 @@
-import { Data, escapeString, HashCons } from './datastructures/data.js';
+import { type Data, escapeString, HashCons } from './datastructures/data.js';
 
 export type Term =
   | null // Trivial type ()

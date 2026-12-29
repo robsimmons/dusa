@@ -1,14 +1,14 @@
 import { test, expect } from 'vitest';
 import {
-  AVL,
-  AVLNode,
+  type AVL,
+  type AVLNode,
   lookup as lookupAVL,
   insert as insertAVL,
   choose as chooseAVL,
   remove as removeAVL,
   visit,
   iterator,
-  Ref,
+  type Ref,
 } from './avl.js';
 
 // Adapted from https://www.cs.cmu.edu/~rjsimmon/15122-m15/lec/16-avl/bst-test.c0

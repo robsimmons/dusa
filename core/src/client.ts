@@ -1,28 +1,28 @@
-import { ProgramN as BytecodeProgramN } from './bytecode.js';
+import type { ProgramN as BytecodeProgramN } from './bytecode.js';
 import { compile } from './compile.js';
-import { Data } from './datastructures/data.js';
+import type { Data } from './datastructures/data.js';
 import { Database } from './datastructures/database.js';
 import {
   ascendToRoot,
-  ChoiceTree,
-  ChoiceZipper,
+  type ChoiceTree,
+  type ChoiceZipper,
   collapseTreeUp,
   step,
   StepResult,
   stepState,
 } from './engine/choiceengine.js';
-import { assertConclusion, createSearchState, SearchState } from './engine/forwardengine.js';
-import { ingestBytecodeProgram, Program as InternalProgram } from './engine/program.js';
+import { assertConclusion, createSearchState, type SearchState } from './engine/forwardengine.js';
+import { ingestBytecodeProgram, type Program as InternalProgram } from './engine/program.js';
 import {
-  BigFact,
-  BigTerm,
+  type BigFact,
+  type BigTerm,
   compareTerms,
   dataToBigTerm,
   dataToTerm,
-  Fact,
-  InputFact,
-  InputTerm,
-  Term,
+  type Fact,
+  type InputFact,
+  type InputTerm,
+  type Term,
   termToData,
 } from './termoutput.js';
 import { generatorMap } from './util/polyfill.js';

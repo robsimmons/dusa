@@ -1,13 +1,13 @@
-import { SourceLocation } from '../parsing/source-location.js';
-import { BUILT_IN_PRED } from './dusa-builtins.js';
+import type { SourceLocation } from '../parsing/source-location.js';
+import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import {
-  Conclusion,
-  ParsedDeclaration,
-  ParsedPremise,
-  ParsedTopLevel,
+  type Conclusion,
+  type ParsedDeclaration,
+  type ParsedPremise,
+  type ParsedTopLevel,
   headToString,
 } from './syntax.js';
-import { ParsedPattern, Pattern, termToString } from './terms.js';
+import { type ParsedPattern, type Pattern, termToString } from './terms.js';
 
 export type FlatPremise =
   | {

@@ -1,5 +1,5 @@
-import { Program, ProgramN } from './bytecode.js';
-import { Issue } from './client.js';
+import type { Program, ProgramN } from './bytecode.js';
+import type { Issue } from './client.js';
 import { check as checkImpl } from './language/check.js';
 import { compile as compileImpl } from './language/compile.js';
 import { parse } from './language/dusa-parser.js';

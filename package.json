@@ -8,6 +8,7 @@
   ],
   "scripts": {
     "build": "npm run build -w=core && npm run build -w=docs && npm run build -w=frontend && mv docs/dist/* frontend/dist",
+    "check": "npm run check --workspaces",
     "prettier": "prettier --check .",
     "prettier:fix": "prettier --write ."
   },

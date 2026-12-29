@@ -1,13 +1,13 @@
 import { test, expect } from 'vitest';
 import {
-  Trie,
-  TrieNode,
+  type Trie,
+  type TrieNode,
   lookup as lookupTrie,
   insert as insertTrie,
   remove as removeTrie,
   visit,
 } from './trie.js';
-import { Ref } from './avl.js';
+import type { Ref } from './avl.js';
 
 const lookup = <T>(t: Trie<string, T>, x: string[]) => {
   const res = lookupTrie(t, x, x.length);

@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest';
-import { Data, HashCons } from '../datastructures/data.js';
+import { type Data, HashCons } from '../datastructures/data.js';
 import { nondeterministicStringMatcher } from './stackmachine.js';
 
 const data = new HashCons();

@@ -1,4 +1,4 @@
-import {
+import type {
   Pattern as Shape,
   Program as BytecodeProgram,
   Rule as BytecodeRule,
@@ -6,13 +6,13 @@ import {
   Instruction,
   Const,
 } from '../bytecode.js';
-import {
+import type {
   BinarizedProgram,
   BinarizedRule,
   Conclusion as BinarizedConclusion,
   BuiltinRule,
 } from './binarize.js';
-import { BUILT_IN_PRED } from './dusa-builtins.js';
+import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import { patternsToShapes, patternToShape } from './shape.js';
 
 function generateConclusion(

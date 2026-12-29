@@ -9,11 +9,12 @@ export default tseslint.config(
   {
     ignores: [
       'dusa.mjs',
-      'dist/',
-      'lib/',
+      'frontend/dist',
+      'core/lib',
+      'core/dusa.umd.js',
       'docs/dist/',
       'docs/src/env.d.ts',
-      'docs/.astro/types.d.ts',
+      'docs/.astro/*.d.ts',
     ],
   },
   { rules: { '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }] } },

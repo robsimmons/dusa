@@ -1,8 +1,8 @@
-import { Token, dusaTokenizer } from './dusa-tokenizer.js';
-import { ParsedPattern } from './terms.js';
-import { ParsedConclusion, ParsedPremise, ParsedTopLevel } from './syntax.js';
-import { Issue, parseWithStreamParser } from '../parsing/parser.js';
-import { SourceLocation, SourcePosition } from '../parsing/source-location.js';
+import { type Token, dusaTokenizer } from './dusa-tokenizer.js';
+import type { ParsedPattern } from './terms.js';
+import type { ParsedConclusion, ParsedPremise, ParsedTopLevel } from './syntax.js';
+import { type Issue, parseWithStreamParser } from '../parsing/parser.js';
+import type { SourceLocation, SourcePosition } from '../parsing/source-location.js';
 import { BUILT_IN_MAP, isBuiltIn } from './dusa-builtins.js';
 
 interface ImperativeStream<T> {

@@ -1,5 +1,5 @@
-import { Pattern } from './terms.js';
-import { Pattern as Shape } from '../bytecode.js';
+import type { Pattern } from './terms.js';
+import type { Pattern as Shape } from '../bytecode.js';
 
 export function patternsToShapes(
   patterns: Pattern[],

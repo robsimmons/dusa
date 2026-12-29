@@ -3,12 +3,12 @@ import {
   Dusa,
   DusaCompileError,
   DusaRuntimeError,
-  InputFact,
-  InputTerm,
-  Term,
+  type InputFact,
+  type InputTerm,
+  type Term,
 } from './client.js';
 
-import { parseArgs, ParseArgsConfig } from 'util';
+import { parseArgs, type ParseArgsConfig } from 'util';
 import { readFileSync } from 'node:fs';
 
 function parseArgsConfig(args: string[]): ParseArgsConfig {
