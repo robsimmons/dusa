@@ -2,7 +2,7 @@ import { setDifference, setIntersection, setUnion } from '../util/polyfill.js';
 import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import type { FlatDeclaration, FlatPremise } from './flatten.js';
 import { headToString, type Conclusion as RawConclusion } from './syntax.js';
-import { type Pattern, freeVars, termToString } from './terms.js';
+import { freeVars, type Pattern, termToString } from './terms.js';
 
 export type Conclusion =
   | { type: 'intermediate'; name: string; vars: string[] }

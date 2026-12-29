@@ -1,5 +1,5 @@
 import ReactDOM from 'react-dom/client';
-import { setup, type DOCUMENT, type Inspector as INSPECTOR } from 'sketchzone';
+import { type DOCUMENT, type Inspector as INSPECTOR, setup } from 'sketchzone';
 
 import { codemirrorExtensions } from './codemirror.js';
 import {
@@ -49,4 +49,6 @@ setup({
   appName: 'Dusa',
   infoUrl: '/docs/',
   documentName: 'program',
+}).catch((err) => {
+  console.error('Top level setup() called error', err);
 });

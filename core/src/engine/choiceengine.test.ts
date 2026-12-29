@@ -1,11 +1,12 @@
-import { test, expect } from 'vitest';
-import { ingestBytecodeProgram, type Program } from './program.js';
-import { type ChoiceTree, type ChoiceZipper, step } from './choiceengine.js';
-import { type AgendaMember, createSearchState } from './forwardengine.js';
-import { Database } from '../datastructures/database.js';
+import { expect, test } from 'vitest';
+
+import { compileBig } from '../compile.js';
 import type { List } from '../datastructures/conslist.js';
 import type { Data } from '../datastructures/data.js';
-import { compileBig } from '../compile.js';
+import { Database } from '../datastructures/database.js';
+import { type ChoiceTree, type ChoiceZipper, step } from './choiceengine.js';
+import { type AgendaMember, createSearchState } from './forwardengine.js';
+import { ingestBytecodeProgram, type Program } from './program.js';
 
 function build(source: string) {
   return ingestBytecodeProgram(compileBig(source));

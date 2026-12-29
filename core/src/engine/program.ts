@@ -1,10 +1,10 @@
 import type {
-  Pattern,
   ConclusionN,
-  ProgramN,
-  PatternN,
   Instruction,
   InstructionN,
+  Pattern,
+  PatternN,
+  ProgramN,
 } from '../bytecode.js';
 import { HashCons } from '../datastructures/data.js';
 

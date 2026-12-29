@@ -3,7 +3,7 @@ import { cons, type List } from '../datastructures/conslist.js';
 import { type Data, DataSet, HashCons } from '../datastructures/data.js';
 import { type Constraint, Database } from '../datastructures/database.js';
 import { apply, match } from './dataterm.js';
-import type { Program, Conclusion } from './program.js';
+import type { Conclusion, Program } from './program.js';
 import { runInstructions } from './stackmachine.js';
 
 type Intermediate = { type: 'intermediate'; name: string; args: Data[] };

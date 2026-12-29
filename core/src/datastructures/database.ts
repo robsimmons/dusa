@@ -1,7 +1,7 @@
-import { type Data, DataSet } from './data.js';
-import { lookup as lookupTree, visit as visitTree } from './avl.js';
-import { type TrieNode, lookup as lookupTrie, visit as visitTrie } from './trie.js';
 import { AttributeMap } from './attributemap.js';
+import { lookup as lookupTree, visit as visitTree } from './avl.js';
+import { type Data, DataSet } from './data.js';
+import { lookup as lookupTrie, type TrieNode, visit as visitTrie } from './trie.js';
 
 export type Constraint = { type: 'just'; just: Data } | { type: 'noneOf'; noneOf: DataSet };
 
@@ -106,7 +106,7 @@ function* visitor(
   }
 }
 
-// eslint-disable-next-line require-yield
+// oxlint-disable-next-line require-yield
 function* nullIterator<T>(): Generator<T> {
   return;
 }

@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { parseArgs, type ParseArgsConfig } from 'util';
+
 import {
   compareTerms,
   Dusa,
@@ -7,9 +10,6 @@ import {
   type InputTerm,
   type Term,
 } from './client.js';
-
-import { parseArgs, type ParseArgsConfig } from 'util';
-import { readFileSync } from 'node:fs';
 
 function parseArgsConfig(args: string[]): ParseArgsConfig {
   return {
@@ -58,8 +58,6 @@ function parseArgsConfig(args: string[]): ParseArgsConfig {
     },
   };
 }
-
-/* eslint @typescript-eslint/no-explicit-any: "off" */
 
 function validateTerm(term: any): term is InputTerm {
   if (typeof term === 'number') return true;

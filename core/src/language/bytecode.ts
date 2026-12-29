@@ -1,15 +1,15 @@
 import type {
-  Pattern as Shape,
+  Conclusion as BytecodeConclusion,
   Program as BytecodeProgram,
   Rule as BytecodeRule,
-  Conclusion as BytecodeConclusion,
-  Instruction,
   Const,
+  Instruction,
+  Pattern as Shape,
 } from '../bytecode.js';
 import type {
+  Conclusion as BinarizedConclusion,
   BinarizedProgram,
   BinarizedRule,
-  Conclusion as BinarizedConclusion,
   BuiltinRule,
 } from './binarize.js';
 import type { BUILT_IN_PRED } from './dusa-builtins.js';

@@ -1,12 +1,13 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
+import { compile } from '../client.js';
+import { HashCons } from '../datastructures/data.js';
 import {
   createSearchState,
   learnImmediateConsequences,
   type SearchState,
 } from './forwardengine.js';
-import { HashCons } from '../datastructures/data.js';
 import { ingestBytecodeProgram, type Program } from './program.js';
-import { compile } from '../client.js';
 
 function build(source: string) {
   return ingestBytecodeProgram(compile(source));

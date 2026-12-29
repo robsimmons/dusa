@@ -1,16 +1,16 @@
+import type { Pattern as Shape } from '../bytecode.js';
+import { setDifference, setUnion, subsetEq } from '../util/polyfill.js';
 import {
   type BinarizedProgram,
   type BinarizedRule,
-  type JoinRule,
-  type UnaryRule,
   freeVarsConclusion,
+  type JoinRule,
   joinVars,
+  type UnaryRule,
   usedPremiseVars,
 } from './binarize.js';
-import type { Pattern } from './terms.js';
-import type { Pattern as Shape } from '../bytecode.js';
 import { patternsToShapes, shapesEqual, shapesToPatterns } from './shape.js';
-import { setDifference, setUnion, subsetEq } from '../util/polyfill.js';
+import type { Pattern } from './terms.js';
 
 /**
  * An IndexMap contains partial information about the indices needed for each

@@ -1,14 +1,3 @@
-import { DOCUMENT } from 'sketchzone';
-import React from 'react';
-import type { WorkerStats, AppToWorkerMsg, WorkerToAppMsg } from './worker.js';
-import {
-  BytecodeProgram,
-  compile,
-  DusaCompileError,
-  type Issue,
-  type BigFact,
-  type BigTerm,
-} from 'dusa';
 import {
   ChevronLeftIcon,
   ChevronRightIcon,
@@ -17,6 +6,18 @@ import {
   PauseIcon,
   PlayIcon,
 } from '@radix-ui/react-icons';
+import {
+  type BigFact,
+  type BigTerm,
+  BytecodeProgram,
+  compile,
+  DusaCompileError,
+  type Issue,
+} from 'dusa';
+import React from 'react';
+import { DOCUMENT } from 'sketchzone';
+
+import type { AppToWorkerMsg, WorkerStats, WorkerToAppMsg } from './worker.js';
 // import { escapeString } from 'dusa';
 
 interface Props {

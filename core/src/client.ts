@@ -75,7 +75,7 @@ export class Dusa {
   private cachedSolution: 'unknown' | null | DusaSolution = 'unknown';
 
   get relations(): string[] {
-    return [...Object.keys(this.prog.arities)];
+    return Object.keys(this.prog.arities);
   }
 
   [Symbol.iterator]() {
@@ -286,7 +286,7 @@ class DusaSolutionImpl implements DusaSolution {
   }
 
   private factsImpl() {
-    return [...Object.entries(this.prog.arities)]
+    return Object.entries(this.prog.arities)
       .sort((a, b) => (a[0] > b[0] ? 1 : a[0] < b[0] ? -1 : 0))
       .map(([pred, arity]) => {
         return { pred, rows: [...this.lookupImpl(pred, [])], hasValue: arity.value };

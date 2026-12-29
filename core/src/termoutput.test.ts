@@ -1,6 +1,7 @@
-import { test, expect } from 'vitest';
-import { dataToTerm, termToData, termToString } from './termoutput.js';
+import { expect, test } from 'vitest';
+
 import { HashCons } from './datastructures/data.js';
+import { dataToTerm, termToData, termToString } from './termoutput.js';
 
 const data = new HashCons();
 

@@ -1,8 +1,9 @@
-import { test, expect } from 'vitest';
-import { srcToBinarized } from './binarize.test.js';
+import { expect, test } from 'vitest';
+
 import { makeIntermediatePredicatesMatchJoinOrder } from './binarize.js';
-import { generateIndices } from './indexes.js';
+import { srcToBinarized } from './binarize.test.js';
 import { generateBytecode } from './bytecode.js';
+import { generateIndices } from './indexes.js';
 
 function srcToBytecode(source: string) {
   const binarized = srcToBinarized(source);
