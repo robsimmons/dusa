@@ -6,24 +6,23 @@ import {
   Decoration,
   DecorationSet,
   EditorView,
-  ViewPlugin,
-  ViewUpdate,
   keymap,
   lineNumbers,
   tooltips,
+  ViewPlugin,
+  ViewUpdate,
 } from '@codemirror/view';
 import { classHighlighter } from '@lezer/highlight';
-
 import {
-  ParserState,
-  dusaTokenizer,
-  StringStream,
-  Issue,
-  parseTokens,
-  ParsedDeclaration,
   check,
-  SourcePosition,
+  dusaTokenizer,
+  Issue,
+  ParsedDeclaration,
+  ParserState,
+  parseTokens,
   parseWithStreamParser,
+  SourcePosition,
+  StringStream,
 } from 'dusa/internals';
 
 const bogusPosition = {

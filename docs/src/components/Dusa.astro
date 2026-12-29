@@ -1,6 +1,6 @@
 ---
-import { spanHighlight } from './js/tokenizer-highlighter';
 import { dusaTokenizer } from './js/dusa-tokenizer';
+import { spanHighlight } from './js/tokenizer-highlighter';
 
 function trimSlightly(code: string): string {
   const code2 =
@@ -17,10 +17,7 @@ function htmlEscape(code: string) {
 }
 
 const highlightedCode = spanHighlight(
-  dusaTokenizer(
-    (Astro.props.predicates ?? []),
-    (Astro.props.builtins ?? []),
-  ),
+  dusaTokenizer(Astro.props.predicates ?? [], Astro.props.builtins ?? []),
   trimSlightly(Astro.props.code ?? ''),
 )
   .map((line) => {
@@ -28,8 +25,8 @@ const highlightedCode = spanHighlight(
       if (tag) {
         return `<span class="tok-${tag}">${htmlEscape(contents)}</span>`;
       } else {
-        return htmlEscape(contents);     
-      } 
+        return htmlEscape(contents);
+      }
     });
     return `${htmlLine.join('')}`;
   })

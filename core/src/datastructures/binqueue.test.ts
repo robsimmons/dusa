@@ -1,5 +1,6 @@
+import { expect, test } from 'vitest';
+
 import PQ from './binqueue.js';
-import { test, expect } from 'vitest';
 
 test(`Priority queue insertion and removal`, () => {
   let q: PQ<number> = PQ.new();
@@ -9,6 +10,7 @@ test(`Priority queue insertion and removal`, () => {
     q = q.push(i, i);
   }
   for (let i = 999; i >= 0; i--) {
+    console.log(q.debugToString());
     [n, q] = q.pop();
     expect(q.length).toEqual(i);
     expect(n).toEqual(i);

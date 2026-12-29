@@ -2,10 +2,10 @@ import type { SourceLocation } from '../parsing/source-location.js';
 import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import {
   type Conclusion,
+  headToString,
   type ParsedDeclaration,
   type ParsedPremise,
   type ParsedTopLevel,
-  headToString,
 } from './syntax.js';
 import { type ParsedPattern, type Pattern, termToString } from './terms.js';
 

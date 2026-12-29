@@ -1,14 +1,15 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
 import {
   type AVL,
   type AVLNode,
-  lookup as lookupAVL,
-  insert as insertAVL,
   choose as chooseAVL,
+  insert as insertAVL,
+  iterator,
+  lookup as lookupAVL,
+  type Ref,
   remove as removeAVL,
   visit,
-  iterator,
-  type Ref,
 } from './avl.js';
 
 // Adapted from https://www.cs.cmu.edu/~rjsimmon/15122-m15/lec/16-avl/bst-test.c0
@@ -155,7 +156,7 @@ test('insert random', () => {
     for (let j = i; j < LIMIT; j++) {
       expect(lookup(t, A[j])).toBeNull();
     }
-    expect([...iterator(t)].sort(([_kA, a], [_kB, b]) => a - b).map(([_, x]) => x)).toStrictEqual(
+    expect([...iterator(t)].sort(([_kA, a], [_kB, b]) => a - b).map(([_k, x]) => x)).toStrictEqual(
       Array.from({ length: i }).map((_, n) => n),
     );
     [t] = insert(t, key, i);

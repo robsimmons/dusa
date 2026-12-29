@@ -1,4 +1,5 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
 import { parse } from './dusa-parser.js';
 import { declToString } from './syntax.js';
 

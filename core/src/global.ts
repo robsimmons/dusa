@@ -1,12 +1,12 @@
 import {
   compareTerm,
   compareTerms,
-  Dusa as DusaClient,
-  DusaRuntimeError,
-  termToString,
   compile,
   compileBig,
+  Dusa as DusaClient,
   DusaCompileError,
+  DusaRuntimeError,
+  termToString,
 } from './client.js';
 
 export default class Dusa extends DusaClient {

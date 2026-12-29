@@ -1,21 +1,23 @@
 {
   "private": true,
-  "type": "module",
   "workspaces": [
     "core",
     "docs",
     "frontend"
   ],
+  "type": "module",
   "scripts": {
     "build": "npm run build -w=core && npm run build -w=docs && npm run build -w=frontend && mv docs/dist/* frontend/dist",
     "check": "npm run check --workspaces",
-    "prettier": "prettier --check .",
-    "prettier:fix": "prettier --write ."
+    "format": "oxfmt --check",
+    "format:fix": "oxfmt",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix"
   },
   "devDependencies": {
-    "eslint": "^9.15.0",
-    "prettier": "^3.10.3",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.16.0"
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "tsrs": "^7.1.0",
+    "typescript": "^6.0.3"
   }
 }

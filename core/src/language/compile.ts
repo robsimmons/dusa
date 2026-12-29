@@ -6,7 +6,7 @@ import {
 } from './binarize.js';
 import { generateBytecode } from './bytecode.js';
 import type { BUILT_IN_PRED } from './dusa-builtins.js';
-import { flattenDecls, flatProgramToString } from './flatten.js';
+import { flatProgramToString, flattenDecls } from './flatten.js';
 import { generateIndices } from './indexes.js';
 import { transformLazy } from './lazy.js';
 import type { ParsedDeclaration, ParsedTopLevel } from './syntax.js';

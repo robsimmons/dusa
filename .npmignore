@@ -12,9 +12,7 @@ isolate*
 /public
 /src
 
-/.prettierignore
-/.prettierrc
-/eslint.config.js
+/.*rc.json
 /index.html
 /tsconfig*.json
 /vite.config.ts

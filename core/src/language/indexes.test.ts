@@ -1,10 +1,11 @@
-import { test, expect } from 'vitest';
-import { srcToBinarized } from './binarize.test.js';
+import { expect, test } from 'vitest';
+
 import {
   type BinarizedProgram,
   binarizedProgramToString,
   makeIntermediatePredicatesMatchJoinOrder,
 } from './binarize.js';
+import { srcToBinarized } from './binarize.test.js';
 import { generateIndices } from './indexes.js';
 
 function srcToIndexed(source: string) {

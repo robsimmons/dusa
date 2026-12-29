@@ -1,17 +1,17 @@
+import {
+  choose as chooseTree,
+  insert as insertTree,
+  lookup as lookupTree,
+  type Ref,
+  remove as removeTree,
+  type AVL as Tree,
+} from './avl.js';
 import type { Data } from './data.js';
 import {
-  type AVL as Tree,
-  lookup as lookupTree,
-  insert as insertTree,
-  remove as removeTree,
-  choose as chooseTree,
-  type Ref,
-} from './avl.js';
-import {
-  type Trie,
-  lookup as lookupTrie,
   insert as insertTrie,
+  lookup as lookupTrie,
   remove as removeTrie,
+  type Trie,
   type TrieNode,
 } from './trie.js';
 

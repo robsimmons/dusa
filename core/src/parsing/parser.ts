@@ -1,5 +1,5 @@
-import { makeStream, type StringStream } from './string-stream.js';
 import type { SourceLocation } from './source-location.js';
+import { makeStream, type StringStream } from './string-stream.js';
 
 export interface StreamParser<State, Tree> {
   startState: State;
@@ -22,7 +22,6 @@ export interface StreamParser<State, Tree> {
 export type Tag =
   | 'invalid' // disallowed syntax
   | 'comment' // # hello
-  | 'variableName' // X, Y, Z
   | 'literal' // foo, plus, a, f, succ, z
   | 'unit' // ()
   | 'string' // "Hello"

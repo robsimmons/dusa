@@ -1,12 +1,12 @@
 import {
-  type AVL as Tree,
-  lookup as lookupTree,
-  insert as insertTree,
   choose as chooseTree,
+  insert as insertTree,
+  iterator as iteratorTree,
+  lookup as lookupTree,
+  type Ref,
   remove as removeTree,
   singleton as singletonTree,
-  iterator as iteratorTree,
-  type Ref,
+  type AVL as Tree,
 } from './avl.js';
 
 type ViewsIndex = number;

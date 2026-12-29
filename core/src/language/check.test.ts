@@ -1,6 +1,7 @@
-import { test, expect } from 'vitest';
-import { parse } from './dusa-parser.js';
+import { expect, test } from 'vitest';
+
 import { check } from './check.js';
+import { parse } from './dusa-parser.js';
 
 function runCheck(source: string) {
   const parsed = parse(source);

@@ -1,8 +1,9 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
+import { compileBig } from '../compile.js';
 import { Database } from '../datastructures/database.js';
 import { execute } from './choiceengine.js';
 import { ingestBytecodeProgram, type Program } from './program.js';
-import { compileBig } from '../compile.js';
 
 function build(source: string) {
   return ingestBytecodeProgram(compileBig(source));

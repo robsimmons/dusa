@@ -1,7 +1,8 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
+import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import { parse } from './dusa-parser.js';
 import { flatDeclToString, flatProgramToString, flattenDecls } from './flatten.js';
-import type { BUILT_IN_PRED } from './dusa-builtins.js';
 import { transformLazy } from './lazy.js';
 
 function flatten(

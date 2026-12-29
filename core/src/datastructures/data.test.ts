@@ -1,4 +1,5 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
 import { type DataView, HashCons } from './data.js';
 
 test('Internalizing basic types', () => {

@@ -1,6 +1,15 @@
+/*
+Implementation of priority queues using binomial heaps.
+https://en.wikipedia.org/wiki/Binomial_heap
+Implementation follows CLRS Chapter 19
+*/
+
 interface Node<T> {
+  /** Exponent: this subtree contains 2^exp elements */
   exp: number;
+  /** Element stored at this node */
   elem: T;
+  /** Priority (all child nodes have at priority >= prio) */
   prio: number;
   firstChild: Node<T> | null;
   nextChild: Node<T> | null;
@@ -82,7 +91,7 @@ function remove<T>(heaps: (null | Node<T>)[]): [T, (null | Node<T>)[]] {
   while (heaps1.length > 0 && heaps1[heaps1.length - 1] === null) {
     heaps1.pop();
   }
-  const heaps2 = new Array(removed.exp);
+  const heaps2: (Node<T> | null)[] = Array.from({ length: removed.exp }, () => null);
   for (
     let removedChild = removed.firstChild;
     removedChild !== null;

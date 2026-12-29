@@ -1,5 +1,6 @@
-import { test, expect } from 'vitest';
-import { compareTerms, termToString, Dusa, DusaCompileError } from './client.js';
+import { expect, test } from 'vitest';
+
+import { compareTerms, Dusa, DusaCompileError, termToString } from './client.js';
 
 function solutions(dusa: Dusa, pred: string = 'res') {
   const sols: string[] = [];

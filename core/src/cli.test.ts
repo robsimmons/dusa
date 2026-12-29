@@ -1,4 +1,5 @@
-import { test, expect } from 'vitest';
+import { expect, test } from 'vitest';
+
 import { runDusaCli } from './cli.js';
 import type { InputFact } from './termoutput.js';
 
